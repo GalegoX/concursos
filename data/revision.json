@@ -1,5 +1,5 @@
 {
- "revisado": "2026-11-28T21:41-03:00",
+ "revisado": "2026-11-29T16:24-03:00",
  "fuentes": [
   {
    "id": "rectorado",
@@ -8,7 +8,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 17,
-   "ultima_ok": "2026-11-28T21:41-03:00"
+   "ultima_ok": "2026-11-29T16:24-03:00"
   },
   {
    "id": "ingenieria",
@@ -17,7 +17,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 14,
-   "ultima_ok": "2026-11-28T21:41-03:00"
+   "ultima_ok": "2026-11-29T16:24-03:00"
   },
   {
    "id": "fcnycs",
@@ -25,8 +25,8 @@
    "url": "https://www.fcn.unp.edu.ar/",
    "ambito": "nodocente",
    "ok": false,
-   "error": "La página no existe (error 404): puede haberse mudado",
-   "fallas": 3,
+   "error": "No respondió (ConnectionError)",
+   "fallas": 4,
    "ultima_ok": "2026-11-27T17:01-03:00"
   },
   {
@@ -36,7 +36,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 6,
-   "ultima_ok": "2026-11-28T21:41-03:00"
+   "ultima_ok": "2026-11-29T16:24-03:00"
   },
   {
    "id": "digesto",
@@ -45,7 +45,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 33,
-   "ultima_ok": "2026-11-28T21:41-03:00"
+   "ultima_ok": "2026-11-29T16:24-03:00"
   },
   {
    "id": "judicial",
@@ -54,7 +54,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 19,
-   "ultima_ok": "2026-11-28T21:41-03:00"
+   "ultima_ok": "2026-11-29T16:24-03:00"
   },
   {
    "id": "mpf",
@@ -63,7 +63,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 31,
-   "ultima_ok": "2026-11-28T21:41-03:00"
+   "ultima_ok": "2026-11-29T16:24-03:00"
   },
   {
    "id": "defensa",
@@ -72,7 +72,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 59,
-   "ultima_ok": "2026-11-28T21:41-03:00"
+   "ultima_ok": "2026-11-29T16:24-03:00"
   },
   {
    "id": "defensoria_nacion",
@@ -81,7 +81,7 @@
    "ambito": "judicial",
    "ok": false,
    "error": "No respondió en 45 segundos",
-   "fallas": 29,
+   "fallas": 30,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }
  ],
