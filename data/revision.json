@@ -1,5 +1,5 @@
 {
- "revisado": "2026-11-30T21:08-03:00",
+ "revisado": "2026-12-02T06:07-03:00",
  "fuentes": [
   {
    "id": "rectorado",
@@ -8,7 +8,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 17,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "ingenieria",
@@ -17,7 +17,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 14,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "fcnycs",
@@ -26,7 +26,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 1,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "humanidades",
@@ -35,7 +35,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 6,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "digesto",
@@ -44,7 +44,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 33,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "judicial",
@@ -53,7 +53,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 19,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "mpf",
@@ -62,7 +62,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 31,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "defensa",
@@ -71,7 +71,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 59,
-   "ultima_ok": "2026-11-30T21:08-03:00"
+   "ultima_ok": "2026-12-02T06:07-03:00"
   },
   {
    "id": "defensoria_nacion",
@@ -80,7 +80,7 @@
    "ambito": "judicial",
    "ok": false,
    "error": "No respondió en 45 segundos",
-   "fallas": 32,
+   "fallas": 33,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }
  ],
@@ -109,14 +109,14 @@
   },
   "digesto_titulos": {
    "38": [
+    "Declarar de interés y otorgar aval institucional a la propuesta de capacitación \"Nodocentes que evalúan Nodocentes\" con ",
     "Declarar DESIERTO el llamado a Concurso Cerrado Interno para la cobertura de un cargo Categoría 05; Agrupamiento Adminis",
     "Autorizar la modalidad de Contratación Directa por Adjudicación Simple por Especialidad para el pago del servicio de eva",
     "Autorizar el llamado a CONCURSO CERRADO INTERNO para la cobertura de 1 (un) cargo Categoría 03; Agrupamiento Técnico Pro",
     "Declarar DESIERTO el concurso del Programa de Fortalecimiento de la Simulación Clínica en el Sistema Universitario Argen",
     "Modificar la denominación del cargo vacante Categoría 03, Jefe de Departamento, Agrupamiento Técnico Profesional “A”, Tr",
     "Declarar DESIERTOS los llamados a Concursos: Cerrado Interno, Cerrado por Sede y Cerrado General, para la cobertura de u",
-    "Autorizar el llamado a CONCURSO CERRADO INTERNO para la cobertura de 1 (un) cargo Categoría 04; Agrupamiento Administrat",
-    "Autorizar el llamado a CONCURSO CERRADO INTERNO para la cobertura de 1 (un) cargo Categoría 07; Agrupamiento Técnico Pro"
+    "Autorizar el llamado a CONCURSO CERRADO INTERNO para la cobertura de 1 (un) cargo Categoría 04; Agrupamiento Administrat"
    ],
    "22": [
     "Designar a la Dra. Miriam Delma ESCOBAR DAZA- Auxiliar de Primera, dedicación Simple y HASTA CONCURSO-cátedra \"Investiga",
