@@ -15,41 +15,6 @@
  ],
  "concursos": [
   {
-   "id": "judicial:989",
-   "fuente": "judicial",
-   "ambito": "judicial",
-   "titulo": "Sub-Director de la Oficina Judicial",
-   "url": "https://apps1cloud.juschubut.gov.ar/concursos/pages/listadoconcursos.aspx",
-   "detalle": "Oficina Judicial - Sarmiento",
-   "instancia": "abierto",
-   "ciudades": [
-    "Sarmiento"
-   ],
-   "requisitos": "Requisitos de inscripción: serán requisitos para presentarse a este concurso: a) Poseer título universitario de grado en las carreras de Ciencias Sociales, Ciencias Económicas, Ingenierías o afines, Ciencias de la Administración con antecedentes en la Gestión pública y/o privada, legalizado por el Ministerio de Educación de la Nación. Si el título fue emitido con anterioridad al 1° de enero del año 2012, es necesario que también cuente con la legalización del Ministerio del Interior; b) Contar con al menos una antigüedad de dos (2) años desde la aprobación de la última materia del título habilitante, o con diez (10) años de antigüedad como agente en el Poder Judicial de Chubut; c) Aquellos i",
-   "desde": "2026-12-03",
-   "hasta": "2026-12-12",
-   "publicado": "2026-11-24",
-   "resolucion": "14374/2026",
-   "inscribir": "https://forms.gle/xNUrkzUMEBLErQNVA",
-   "circunscripcion": "Sarmiento",
-   "titulo_requerido": "universitario",
-   "inscripcion": "abierta",
-   "titulo_corto": "Sub-Director de la Oficina Judicial",
-   "visto_desde": "2026-11-24",
-   "para": {
-    "bianca": {
-     "nivel": "pagina",
-     "motivo": "Pide título universitario de tu carrera",
-     "notas": [
-      "Te va a servir cuando te recibas."
-     ]
-    }
-   },
-   "fuente_nombre": "Poder Judicial del Chubut",
-   "instancia_nombre": "Abierto al público",
-   "titulo_requerido_nombre": "título universitario"
-  },
-  {
    "id": "digesto:0c1860aa-4722-40cb-a23e-f5383aae198a",
    "fuente": "digesto",
    "ambito": "nodocente",
@@ -595,6 +560,40 @@
    "fuente_nombre": "Ministerio Público Fiscal del Chubut",
    "instancia_nombre": "Abierto al público",
    "titulo_requerido_nombre": "título de abogado/a"
+  },
+  {
+   "id": "judicial:989",
+   "fuente": "judicial",
+   "ambito": "judicial",
+   "titulo": "Sub-Director de la Oficina Judicial",
+   "url": "https://apps1cloud.juschubut.gov.ar/concursos/pages/listadoconcursos.aspx",
+   "detalle": "Oficina Judicial - Sarmiento",
+   "instancia": "abierto",
+   "ciudades": [
+    "Sarmiento"
+   ],
+   "requisitos": "Requisitos de inscripción: serán requisitos para presentarse a este concurso: a) Poseer título universitario de grado en las carreras de Ciencias Sociales, Ciencias Económicas, Ingenierías o afines, Ciencias de la Administración con antecedentes en la Gestión pública y/o privada, legalizado por el Ministerio de Educación de la Nación. Si el título fue emitido con anterioridad al 1° de enero del año 2012, es necesario que también cuente con la legalización del Ministerio del Interior; b) Contar con al menos una antigüedad de dos (2) años desde la aprobación de la última materia del título habilitante, o con diez (10) años de antigüedad como agente en el Poder Judicial de Chubut; c) Aquellos i",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-12",
+   "publicado": "2026-11-24",
+   "resolucion": "14374/2026",
+   "circunscripcion": "Sarmiento",
+   "titulo_requerido": "universitario",
+   "inscripcion": "cerrada",
+   "titulo_corto": "Sub-Director de la Oficina Judicial",
+   "visto_desde": "2026-11-24",
+   "para": {
+    "bianca": {
+     "nivel": "pagina",
+     "motivo": "Pide título universitario de tu carrera",
+     "notas": [
+      "Te va a servir cuando te recibas."
+     ]
+    }
+   },
+   "fuente_nombre": "Poder Judicial del Chubut",
+   "instancia_nombre": "Abierto al público",
+   "titulo_requerido_nombre": "título universitario"
   },
   {
    "id": "judicial:987",
