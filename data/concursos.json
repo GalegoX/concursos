@@ -125,6 +125,28 @@
    "agrupamiento_nombre": "Técnico Profesional \"A\""
   },
   {
+   "id": "mpf:llamado-a-concurso-cerrado-oficial-superior-trelew-22",
+   "fuente": "mpf",
+   "ambito": "judicial",
+   "titulo": "Llamado a concurso cerrado - Oficial superior - Trelew",
+   "url": "https://www.mpfchubut.gov.ar/concursos/concursos-cerrados/llamado-a-concurso-cerrado-oficial-superior-trelew-22",
+   "detalle": "Concurso Cerrado",
+   "instancia": "cerrado",
+   "ciudades": [
+    "Trelew"
+   ],
+   "desde": "2027-02-01",
+   "hasta": "2027-02-02",
+   "publicado": "2026-12-17",
+   "titulo_requerido": null,
+   "inscripcion": "por_abrir",
+   "titulo_corto": "Oficial superior - Trelew",
+   "visto_desde": "2026-12-17",
+   "para": {},
+   "fuente_nombre": "Ministerio Público Fiscal del Chubut",
+   "instancia_nombre": "Cerrado"
+  },
+  {
    "id": "judicial:994",
    "fuente": "judicial",
    "ambito": "judicial",
@@ -3232,28 +3254,6 @@
    "fuente_nombre": "Defensa Pública del Chubut",
    "instancia_nombre": "Abierto al público",
    "titulo_requerido_nombre": "título de abogado/a"
-  },
-  {
-   "id": "mpf:llamado-a-concurso-cerrado-jefe-de-departamento-pto-madryn",
-   "fuente": "mpf",
-   "ambito": "judicial",
-   "titulo": "Llamado a concurso cerrado - Jefe de Departamento - Pto. Madryn",
-   "url": "https://www.mpfchubut.gov.ar/concursos/concursos-cerrados/llamado-a-concurso-cerrado-jefe-de-departamento-pto-madryn",
-   "detalle": "Concurso Cerrado",
-   "instancia": "cerrado",
-   "ciudades": [
-    "Puerto Madryn"
-   ],
-   "desde": "2026-03-16",
-   "hasta": "2026-03-18",
-   "publicado": "2026-02-18",
-   "titulo_requerido": null,
-   "inscripcion": "cerrada",
-   "titulo_corto": "Jefe de Departamento - Pto. Madryn",
-   "visto_desde": "2026-10-16",
-   "para": {},
-   "fuente_nombre": "Ministerio Público Fiscal del Chubut",
-   "instancia_nombre": "Cerrado"
   },
   {
    "id": "mpf:llamado-a-concurso-abierto-procuradores-de-fiscalia-oumpf-comodoro-riv-esquel-lago-puelo-r",
