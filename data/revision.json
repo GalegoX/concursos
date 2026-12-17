@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-16T22:48-03:00",
+ "revisado": "2026-12-17T14:14-03:00",
  "fuentes": [
   {
    "id": "rectorado",
@@ -8,7 +8,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 17,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "ingenieria",
@@ -17,7 +17,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 14,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "fcnycs",
@@ -26,7 +26,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 0,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "humanidades",
@@ -35,7 +35,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 4,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "digesto",
@@ -44,7 +44,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 33,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "judicial",
@@ -52,8 +52,8 @@
    "url": "https://apps1cloud.juschubut.gov.ar/concursos/pages/listadoconcursos.aspx",
    "ambito": "judicial",
    "ok": true,
-   "avisos": 16,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "avisos": 17,
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "mpf",
@@ -62,7 +62,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 31,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "defensa",
@@ -71,7 +71,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 59,
-   "ultima_ok": "2026-12-16T22:48-03:00"
+   "ultima_ok": "2026-12-17T14:14-03:00"
   },
   {
    "id": "defensoria_nacion",
@@ -80,7 +80,7 @@
    "ambito": "judicial",
    "ok": false,
    "error": "No respondió en 45 segundos",
-   "fallas": 51,
+   "fallas": 52,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }
  ],
@@ -147,14 +147,14 @@
     "APROBAR el procedimiento formal de la sustanciación del llamado a concurso público cerrado para la promoción del Cr. Lui"
    ],
    "24": [
+    "Suspender y Habilitar una nueva fecha concurso DCHO DE FLIA-CR",
     "Autorizar el Pago a proveedor FCJ - SAPM - 3045/2026; a nombre de Fleitas Raúl Fernando CUIT 20-315688591, Factura C 000",
     "Llamar a concurso Cerrado Interno (Art. 7ª inc. a 1a, Ord. CS N° 186) a los fines de cubrir un Cargo Categoría 7 del Tra",
     "Llamar a concurso Cerrado Interno (Art. 7ª inc. a 1a, Ord. CS N° 186) a los fines de cubrir un Cargo Categoría 3 del Tra",
     "Concurso de profesores: Llamado a inscripción - Derecho de Familia - cargo profesor titular - dedicación simple - CR",
     "Llamado a inscripción - Concurso docente JTP - Personas Jurídicas Civiles y Comerciales - PMy",
     "Llamado a inscripción - Concurso de profesor - Derecho del Consumidor y del Usuario - PMy",
-    "Llamado a inscripción - Concurso de profesor - Derecho de las Obligaciones - PMy",
-    "Llamado a inscripción - Concurso de profesor - Derechos Reales - PMy"
+    "Llamado a inscripción - Concurso de profesor - Derecho de las Obligaciones - PMy"
    ],
    "25": [
     "Rectif.Llamado a concurso JTP - SEMI - EXCL- Personas Juridicas Civiles y Comerciales - PMY",
