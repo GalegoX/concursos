@@ -888,51 +888,55 @@
   "mpf:llamado-a-concurso-cerrado-oficial-superior-trelew-22": {
    "desde": "2026-12-17",
    "avisado": []
+  },
+  "judicial:995": {
+   "desde": "2026-12-18",
+   "avisado": []
   }
  },
  "fuentes": {
   "rectorado": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "ingenieria": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "fcnycs": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "humanidades": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "digesto": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "judicial": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "mpf": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "defensa": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-17T23:28-03:00"
+   "ultima_ok": "2026-12-18T13:49-03:00"
   },
   "defensoria_nacion": {
-   "fallas": 54,
+   "fallas": 55,
    "base": true,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }

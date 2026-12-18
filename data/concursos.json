@@ -147,6 +147,38 @@
    "instancia_nombre": "Cerrado"
   },
   {
+   "id": "judicial:995",
+   "fuente": "judicial",
+   "ambito": "judicial",
+   "titulo": "Profesional",
+   "url": "https://apps1cloud.juschubut.gov.ar/concursos/pages/listadoconcursos.aspx",
+   "detalle": "Cuerpo Interdisciplinario Forense - Trelew",
+   "instancia": "abierto",
+   "ciudades": [
+    "Trelew"
+   ],
+   "requisitos": "Requisitos de inscripción: serán requisitos para presentarse a este concurso: a) Ser argentino nativo, naturalizado o por opción. b) Tener como mínimo veinticinco (25) años de edad. c) Poseer título habilitante de grado de Psicólogo legalizado por el Ministerio de Educación de la Nación. Si el título fue emitido con anterioridad al 1° de enero del año 2012, es necesario que también cuente con la legalización del Ministerio del Interior. d) Contar con al menos una antigüedad de dos (2) años desde la aprobación de la última materia del título habilitante, o con diez (10) años de antigüedad como agente en el Poder Judicial de Chubut. e) Acreditar tres (3) años de ejercicio de la profesión, conf",
+   "desde": "2026-12-30",
+   "hasta": "2027-01-08",
+   "publicado": "2026-12-17",
+   "resolucion": "14393/2026",
+   "circunscripcion": "Trelew",
+   "titulo_requerido": "universitario",
+   "inscripcion": "por_abrir",
+   "titulo_corto": "Profesional",
+   "visto_desde": "2026-12-18",
+   "para": {
+    "bianca": {
+     "nivel": "pagina",
+     "motivo": "Pide título universitario",
+     "notas": []
+    }
+   },
+   "fuente_nombre": "Poder Judicial del Chubut",
+   "instancia_nombre": "Abierto al público",
+   "titulo_requerido_nombre": "título universitario"
+  },
+  {
    "id": "judicial:994",
    "fuente": "judicial",
    "ambito": "judicial",
