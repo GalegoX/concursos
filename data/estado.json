@@ -892,51 +892,55 @@
   "judicial:995": {
    "desde": "2026-12-18",
    "avisado": []
+  },
+  "digesto:52e89992-b6d0-4a79-b766-838a7b58acd0": {
+   "desde": "2026-12-22",
+   "avisado": []
   }
  },
  "fuentes": {
   "rectorado": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "ingenieria": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "fcnycs": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "humanidades": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "digesto": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "judicial": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "mpf": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "defensa": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-21T23:44-03:00"
+   "ultima_ok": "2026-12-22T15:01-03:00"
   },
   "defensoria_nacion": {
-   "fallas": 65,
+   "fallas": 66,
    "base": true,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }

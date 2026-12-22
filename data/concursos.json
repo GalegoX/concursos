@@ -15,6 +15,32 @@
  ],
  "concursos": [
   {
+   "id": "judicial:994",
+   "fuente": "judicial",
+   "ambito": "judicial",
+   "titulo": "Oficial",
+   "url": "https://apps1cloud.juschubut.gov.ar/concursos/pages/listadoconcursos.aspx",
+   "detalle": "TW - Oficina de Gestión Unificada del Fuero de Familia - Trelew",
+   "instancia": "cerrado",
+   "ciudades": [
+    "Trelew"
+   ],
+   "requisitos": "Requisitos de inscripción: Serán requisitos para presentarse a este concurso: a) Poseer estabilidad superior a un año en el empleo judicial en la Provincia de Chubut. b) Tener estudios secundarios completos. c) Pertenecer a los Tribunales u Organismos Judiciales de la Circunscripción en que se cubrirán las vacantes, o haber solicitado con carácter fehaciente, previo y por razones personales su traslado a dicha Circunscripción Judicial.",
+   "desde": "2026-12-22",
+   "hasta": "2026-12-24",
+   "publicado": "2026-12-17",
+   "resolucion": "14392/2026",
+   "inscribir": "https://forms.gle/FkqRA49MEgu8kUBH6",
+   "circunscripcion": "Trelew",
+   "titulo_requerido": null,
+   "inscripcion": "abierta",
+   "titulo_corto": "Oficial",
+   "visto_desde": "2026-12-17",
+   "para": {},
+   "fuente_nombre": "Poder Judicial del Chubut",
+   "instancia_nombre": "Cerrado"
+  },
+  {
    "id": "judicial:993",
    "fuente": "judicial",
    "ambito": "judicial",
@@ -138,6 +164,7 @@
    "desde": "2027-02-01",
    "hasta": "2027-02-02",
    "publicado": "2026-12-17",
+   "estado_fuente": "Concurso vigente",
    "titulo_requerido": null,
    "inscripcion": "por_abrir",
    "titulo_corto": "Oficial superior - Trelew",
@@ -179,29 +206,35 @@
    "titulo_requerido_nombre": "título universitario"
   },
   {
-   "id": "judicial:994",
-   "fuente": "judicial",
-   "ambito": "judicial",
-   "titulo": "Oficial",
-   "url": "https://apps1cloud.juschubut.gov.ar/concursos/pages/listadoconcursos.aspx",
-   "detalle": "TW - Oficina de Gestión Unificada del Fuero de Familia - Trelew",
-   "instancia": "cerrado",
-   "ciudades": [
-    "Trelew"
-   ],
-   "requisitos": "Requisitos de inscripción: Serán requisitos para presentarse a este concurso: a) Poseer estabilidad superior a un año en el empleo judicial en la Provincia de Chubut. b) Tener estudios secundarios completos. c) Pertenecer a los Tribunales u Organismos Judiciales de la Circunscripción en que se cubrirán las vacantes, o haber solicitado con carácter fehaciente, previo y por razones personales su traslado a dicha Circunscripción Judicial.",
-   "desde": "2026-12-22",
-   "hasta": "2026-12-24",
-   "publicado": "2026-12-17",
-   "resolucion": "14392/2026",
-   "circunscripcion": "Trelew",
+   "id": "digesto:52e89992-b6d0-4a79-b766-838a7b58acd0",
+   "fuente": "digesto",
+   "ambito": "nodocente",
+   "titulo": "DECLARAR NULO el llamado a concurso convocado mediante la Resolución Digital R/11 Nº 545/2026, por la cual se autoriza el llamado a CONCURSO CERRADO INTERNO para la cobertura de 1 (un) cargo Categoría 05; Agrupamiento Administrativo, Planta Permanente, para desempeñarse como Subjefe/a de División de Programas y Proyectos de Investigación dependiente de la Secretaría de Ciencia y Técnica según establecen las Ordenanzas de Consejo Superior 186, 209 y 210.- Dejar sin efecto en todos sus términos la Resolución Digital R/11 N° 780/2026, mediante la cual se declara DESIERTO el llamado a Concurso Cerrado Interno para la cobertura de un cargo Categoría 05; Agrupamiento Administrativo, Planta Permanente, para desempeñarse como Subjefe/a de División de Programas y Proyectos de Investigación dependiente de la Secretaría de Ciencia y Técnica.",
+   "url": "https://huarpe.unp.edu.ar/52e89992-b6d0-4a79-b766-838a7b58acd0",
+   "instancia": "interno",
+   "dependencia": "rectorado",
+   "resolucion": "908/2026",
+   "publicado": "2026-12-21",
+   "detalle": "Resoluciones digitales R/11",
+   "categoria": 5,
+   "agrupamiento": "administrativo",
    "titulo_requerido": null,
-   "inscripcion": "por_abrir",
-   "titulo_corto": "Oficial",
-   "visto_desde": "2026-12-17",
-   "para": {},
-   "fuente_nombre": "Poder Judicial del Chubut",
-   "instancia_nombre": "Cerrado"
+   "ciudades": [],
+   "desde": null,
+   "hasta": null,
+   "inscripcion": "sin_fecha",
+   "titulo_corto": "Subjefe/a de División de Programas y Proyectos de Investigación dependiente de la Secret…",
+   "visto_desde": "2026-12-22",
+   "para": {
+    "cristian": {
+     "nivel": "seguir",
+     "motivo": "Cerrado interno de otra dependencia",
+     "notas": []
+    }
+   },
+   "fuente_nombre": "UNPSJB, Digesto de resoluciones",
+   "instancia_nombre": "Cerrado interno",
+   "agrupamiento_nombre": "Administrativo"
   },
   {
    "id": "humanidades:26239",
