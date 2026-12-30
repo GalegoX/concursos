@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-29T15:55-03:00",
+ "revisado": "2026-12-29T21:47-03:00",
  "fuentes": [
   {
    "id": "rectorado",
@@ -8,15 +8,16 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 17,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   {
    "id": "ingenieria",
    "nombre": "UNPSJB, Facultad de Ingeniería",
    "url": "https://www.unp.edu.ar/ingenieria/index.php/es/nodocentes/342-personal-nodocente-concursos",
    "ambito": "nodocente",
-   "ok": true,
-   "avisos": 14,
+   "ok": false,
+   "error": "No se encontró la tabla de concursos: la página cambió de formato.",
+   "fallas": 1,
    "ultima_ok": "2026-12-29T15:55-03:00"
   },
   {
@@ -26,7 +27,7 @@
    "ambito": "nodocente",
    "ok": false,
    "error": "La página no existe (error 404): puede haberse mudado",
-   "fallas": 15,
+   "fallas": 16,
    "ultima_ok": "2026-12-22T20:52-03:00"
   },
   {
@@ -36,7 +37,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 4,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   {
    "id": "digesto",
@@ -45,7 +46,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 34,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   {
    "id": "judicial",
@@ -54,7 +55,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 14,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   {
    "id": "mpf",
@@ -63,7 +64,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 31,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   {
    "id": "defensa",
@@ -72,7 +73,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 59,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   {
    "id": "defensoria_nacion",
@@ -81,7 +82,7 @@
    "ambito": "judicial",
    "ok": false,
    "error": "No respondió en 45 segundos",
-   "fallas": 82,
+   "fallas": 83,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }
  ],

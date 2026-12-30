@@ -902,45 +902,45 @@
   "rectorado": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   "ingenieria": {
-   "fallas": 0,
+   "fallas": 1,
    "base": true,
    "ultima_ok": "2026-12-29T15:55-03:00"
   },
   "fcnycs": {
-   "fallas": 15,
+   "fallas": 16,
    "base": true,
    "ultima_ok": "2026-12-22T20:52-03:00"
   },
   "humanidades": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   "digesto": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   "judicial": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   "mpf": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   "defensa": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-29T15:55-03:00"
+   "ultima_ok": "2026-12-29T21:47-03:00"
   },
   "defensoria_nacion": {
-   "fallas": 82,
+   "fallas": 83,
    "base": true,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }
