@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T21:47-03:00",
+ "revisado": "2027-01-01T15:54-03:00",
  "fuentes": [
   {
    "id": "rectorado",
@@ -8,7 +8,7 @@
    "ambito": "nodocente",
    "ok": false,
    "error": "El sitio respondió con un error interno (502)",
-   "fallas": 1,
+   "fallas": 2,
    "ultima_ok": "2026-12-31T15:52-03:00"
   },
   {
@@ -18,7 +18,7 @@
    "ambito": "nodocente",
    "ok": false,
    "error": "El sitio respondió con un error interno (502)",
-   "fallas": 5,
+   "fallas": 6,
    "ultima_ok": "2026-12-29T15:55-03:00"
   },
   {
@@ -28,7 +28,7 @@
    "ambito": "nodocente",
    "ok": false,
    "error": "El sitio respondió con un error interno (502)",
-   "fallas": 20,
+   "fallas": 21,
    "ultima_ok": "2026-12-22T20:52-03:00"
   },
   {
@@ -38,7 +38,7 @@
    "ambito": "nodocente",
    "ok": false,
    "error": "El sitio respondió con un error interno (502)",
-   "fallas": 1,
+   "fallas": 2,
    "ultima_ok": "2026-12-31T15:52-03:00"
   },
   {
@@ -48,7 +48,7 @@
    "ambito": "nodocente",
    "ok": true,
    "avisos": 35,
-   "ultima_ok": "2026-12-31T21:47-03:00"
+   "ultima_ok": "2027-01-01T15:54-03:00"
   },
   {
    "id": "judicial",
@@ -57,7 +57,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 15,
-   "ultima_ok": "2026-12-31T21:47-03:00"
+   "ultima_ok": "2027-01-01T15:54-03:00"
   },
   {
    "id": "mpf",
@@ -66,7 +66,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 31,
-   "ultima_ok": "2026-12-31T21:47-03:00"
+   "ultima_ok": "2027-01-01T15:54-03:00"
   },
   {
    "id": "defensa",
@@ -75,7 +75,7 @@
    "ambito": "judicial",
    "ok": true,
    "avisos": 59,
-   "ultima_ok": "2026-12-31T21:47-03:00"
+   "ultima_ok": "2027-01-01T15:54-03:00"
   },
   {
    "id": "defensoria_nacion",
@@ -84,7 +84,7 @@
    "ambito": "judicial",
    "ok": false,
    "error": "No respondió en 45 segundos",
-   "fallas": 87,
+   "fallas": 88,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }
  ],
