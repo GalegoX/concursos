@@ -900,51 +900,117 @@
   "judicial:996": {
    "desde": "2026-12-30",
    "avisado": []
+  },
+  "digesto:53d293ce-c3fa-4e19-a892-ffbfbaf11db1": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:9288b02a-c8e3-4dcd-81c5-0385a718d9a6": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:c7610cfb-d65a-4753-9c40-798cd6db36d0": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:cc20e8c4-df24-4a72-9c96-790c81573e20": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:30602d89-ff7f-4bd0-850a-e7012e455d56": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:74b3d1b8-40b3-4dbb-b888-54f3e9d160b6": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:8db8b582-94b1-486c-bbbf-b2d90b47e062": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:3d5bab58-6f8d-4a92-a43b-27532d569765": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:4e44b2a9-1d11-4320-9df9-39fe8f24d0ae": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:38b5a631-ded0-48e2-80c7-243438bb7251": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:ee4bb958-65fb-4c94-9b18-73f1c16e7793": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:d88205f7-e64c-479c-b65b-26408abc2b62": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:bd1bf5a6-84a4-4498-9ba5-86c8f7931bf5": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:223c9266-c5db-4838-997c-daac13ae4458": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:88bed904-557b-48a9-a73f-8a05ec5342b5": {
+   "desde": "2026-12-31",
+   "avisado": []
+  },
+  "digesto:c8339eb8-835f-4bd4-ac44-f8689d722a2f": {
+   "desde": "2026-12-31",
+   "avisado": [
+    "bianca"
+   ]
   }
  },
  "fuentes": {
   "rectorado": {
-   "fallas": 0,
+   "fallas": 1,
    "base": true,
    "ultima_ok": "2026-12-31T15:52-03:00"
   },
   "ingenieria": {
-   "fallas": 4,
+   "fallas": 5,
    "base": true,
    "ultima_ok": "2026-12-29T15:55-03:00"
   },
   "fcnycs": {
-   "fallas": 19,
+   "fallas": 20,
    "base": true,
    "ultima_ok": "2026-12-22T20:52-03:00"
   },
   "humanidades": {
-   "fallas": 0,
+   "fallas": 1,
    "base": true,
    "ultima_ok": "2026-12-31T15:52-03:00"
   },
   "digesto": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-31T15:52-03:00"
+   "ultima_ok": "2026-12-31T21:47-03:00"
   },
   "judicial": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-31T15:52-03:00"
+   "ultima_ok": "2026-12-31T21:47-03:00"
   },
   "mpf": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-31T15:52-03:00"
+   "ultima_ok": "2026-12-31T21:47-03:00"
   },
   "defensa": {
    "fallas": 0,
    "base": true,
-   "ultima_ok": "2026-12-31T15:52-03:00"
+   "ultima_ok": "2026-12-31T21:47-03:00"
   },
   "defensoria_nacion": {
-   "fallas": 86,
+   "fallas": 87,
    "base": true,
    "ultima_ok": "2026-11-12T21:32-03:00"
   }
